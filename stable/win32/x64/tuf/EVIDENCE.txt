@@ -3,12 +3,12 @@ Root version: 1
 Root SHA-256: db88d4445135c02065824de9d035803bfc0b2b7a6eb0e5bb2fc57556e39d478e
 Target: latest.yml
 Target SHA-256: 92922e7eebbe9fe666d2078afd0048695262da949d6862037dfe64567b9d5766
-targets version: 27
-targets expires: 2027-11-30T13:48:52.000Z
+targets version: 28
+targets expires: 2027-12-07T03:27:03.000Z
 targets key ID: 5891691c4bd4a5b708b6bce7d56d302bac748abca683c5575c5904bdce4f4936
-snapshot version: 27
-snapshot expires: 2027-05-29T13:48:52.000Z
+snapshot version: 28
+snapshot expires: 2027-06-05T03:27:03.000Z
 snapshot key ID: 1edd6a865f7f08098715d087545a12cab2b12f6f071466bbfde470cc801ca595
-timestamp version: 27
-timestamp expires: 2027-01-14T13:48:52.000Z
+timestamp version: 28
+timestamp expires: 2027-01-21T03:27:03.000Z
 timestamp key ID: 08b9ba818e587d78ffb0a2ea3b9ea246a7445ad1547e3d96bdba00de714380d0
